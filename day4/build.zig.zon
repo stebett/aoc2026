@@ -1,0 +1,7 @@
+.{
+    .name = .day4,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.18.0-dev.1272+2ff397f75",
+    .paths = .{""},
+    .fingerprint = 0x35c28552ed2239b,
+}
