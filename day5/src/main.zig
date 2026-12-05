@@ -67,7 +67,6 @@ test "7" {
 
 // [bksp]
 fn f(value: u64) !u64 {
-    if (value == 0) return 7;
     var buffer: [64]u8 = undefined;
     const value_string = try std.mem.print(&buffer, "{d}", .{value});
     const len = value_string.len;
